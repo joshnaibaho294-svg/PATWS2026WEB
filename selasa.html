@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selasa — WS Goes To Malang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { pearl: '#FCFAFD', obsidian: '#141218', muted: '#655E6F', violet: '#8C0DCE', blush: '#DB2777', mist: '#EAE4F0' }, fontFamily: { serif: ['"Playfair Display"', 'Georgia', 'serif'], sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] } } } }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased selection:bg-blush/20 selection:text-obsidian">
+    <div class="fixed top-0 left-0 right-0 h-1 bg-mist/80 z-50"><div id="scroll-progress" class="h-full bg-violet w-0 transition-[width] duration-75 ease-out rounded-r-full"></div></div>
+    <nav aria-label="Navigasi Hari" class="fixed top-4 left-1/2 -translate-x-1/2 z-40 max-w-[95vw]">
+        <ul class="glass-nav flex items-center gap-1 sm:gap-1.5 px-2 py-2 rounded-full overflow-x-auto no-scrollbar">
+            <li><a href="Index.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Home</a></li>
+            <li><a href="minggu.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Minggu</a></li>
+            <li><a href="senin.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Senin</a></li>
+            <li><a href="selasa.html" aria-current="page" class="nav-day-link is-active block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Selasa</a></li>
+            <li><a href="rabu.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Rabu</a></li>
+            <li><a href="Index.html#kamis" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Kamis</a></li>
+            <li><a href="Index.html#jumat" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Jumat</a></li>
+            <li><a href="Index.html#sabtu" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Sabtu</a></li>
+        </ul>
+    </nav>
+
+    <header id="top" class="hero-selasa min-h-[65vh] flex flex-col items-center justify-center text-center px-6 pt-28 sm:pt-32 pb-12 relative">
+        <div class="max-w-3xl mx-auto">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-obsidian/65 backdrop-blur-md text-white text-xs sm:text-sm font-medium tracking-wider uppercase mb-6 border border-white/25 shadow-lg"><span class="w-1.5 h-1.5 rounded-full bg-blush"></span>Selasa · 15 Desember 2026</span>
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.12] mb-6 drop-shadow-lg">Sehari dalam <span class="italic font-semibold text-fuchsia-400">Pelayanan</span></h1>
+            <p class="text-white/95 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto font-light drop-shadow-md">Hari ketiga terasa padat dan penuh cerita: dimulai dengan renungan pagi dan briefing, dilanjutkan pelayanan serta latihan, lalu berbagi salad buah dan menikmati malam bersama di Batu.</p>
+        </div>
+        <a href="#galeri-selasa" class="mt-14 inline-flex flex-col items-center gap-2 text-white/90 hover:text-white transition-colors group"><span class="text-xs uppercase tracking-[0.2em] font-medium">Lihat Dokumentasi</span><div class="w-9 h-9 rounded-full border border-white/40 bg-obsidian/35 backdrop-blur-sm flex items-center justify-center shadow-sm animate-gentle-bounce"><svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg></div></a>
+    </header>
+
+    <main id="galeri-selasa" class="max-w-5xl mx-auto px-6 py-12 sm:py-20">
+        <section class="reveal-card mb-20" aria-labelledby="judul-latihan">
+            <div class="text-center max-w-2xl mx-auto mb-8"><p class="text-xs uppercase tracking-[0.2em] text-violet font-semibold mb-3">Pagi hari</p><h2 id="judul-latihan" class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mb-4">Renungan, Briefing, dan Latihan</h2><p class="text-muted text-base leading-relaxed">Hari dimulai dengan renungan pagi dan briefing. Sebagian anggota berlatih bersama Feli di rumah tempat kami tinggal untuk mempersiapkan lagu-lagu pelayanan. Latihan berlangsung cukup lama karena ada banyak lagu yang perlu disiapkan. Feli membantu menjaga latihan tetap fokus, terutama saat semua mengikuti arahan.</p></div>
+            <div class="photo-frame rounded-2xl overflow-hidden bg-obsidian border border-mist shadow-lg"><video controls playsinline preload="metadata" class="w-full max-h-[75vh] object-contain bg-obsidian"><source src="photo/selasa/latihan.mp4" type="video/mp4">Browser Anda tidak mendukung pemutaran video.</video></div>
+        </section>
+
+        <section class="reveal-card mb-20" aria-labelledby="judul-melawat">
+            <div class="text-center max-w-2xl mx-auto mb-8"><p class="text-xs uppercase tracking-[0.2em] text-violet font-semibold mb-3">Pelayanan jemaat</p><h2 id="judul-melawat" class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mb-4">Melawat Bersama Pendeta</h2><p class="text-muted text-base leading-relaxed">Bang Ivan, Bang Lukas, Kak Ital, Kak Gisel, dan Maam Meidy ikut bersama Pdt. Daniel mengunjungi rumah-rumah anggota jemaat. Mereka berbagi waktu dan perhatian melalui pelayanan kunjungan.</p></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/melawat.jpg" alt="Kunjungan kepada anggota jemaat" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/melawat1.jpg" alt="Momen pelayanan saat melawat jemaat" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/melawat2.jpg" alt="Kebersamaan dalam kunjungan jemaat" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/melawat3.jpg" alt="Dokumentasi kunjungan jemaat bersama pendeta" loading="lazy">
+            </div>
+        </section>
+
+        <section class="reveal-card mb-20" aria-labelledby="judul-bonding">
+            <div class="text-center max-w-2xl mx-auto"><p class="text-xs uppercase tracking-[0.2em] text-violet font-semibold mb-3">Siang hari</p><h2 id="judul-bonding" class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mb-4">Makan Siang dan Berbagi Cerita</h2><p class="text-muted text-base leading-relaxed">Di sela kegiatan, kami makan siang bersama sambil mengobrol dan berbagi cerita. Waktu sederhana ini jadi kesempatan untuk semakin akrab dan menikmati kebersamaan.</p></div>
+        </section>
+
+        <section class="reveal-card mb-20" aria-labelledby="judul-salad">
+            <div class="text-center max-w-2xl mx-auto mb-8"><p class="text-xs uppercase tracking-[0.2em] text-violet font-semibold mb-3">Sore hari</p><h2 id="judul-salad" class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mb-4">Berbagi Salad Buah</h2><p class="text-muted text-base leading-relaxed">Pada sore hari, kami membagikan salad buah kepada orang-orang di sekitar rumah. Di tengah kegiatan, salah satu kelompok sempat kehujanan dan berteduh di kafe, sekalian berfoto di photobooth. Momen tak terduga itu justru menjadi bagian yang seru dari hari tersebut.</p></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/IMG-20261215-WA0066.jpg" alt="Berbagi salad buah pada sore hari" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/IMG-20261215-WA0067.jpg" alt="Kegiatan berbagi salad buah bersama" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/IMG-20261215-WA0068.jpg" alt="Momen pelayanan berbagi salad buah" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/IMG-20261215-WA0088.jpg" alt="Dokumentasi kegiatan berbagi salad buah" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/IMG-20261215-WA0090.jpg" alt="Berbagi salad buah dengan masyarakat sekitar" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/IMG-20261215-WA0098.jpg" alt="Kenangan kegiatan berbagi salad buah" loading="lazy">
+            </div>
+        </section>
+
+        <section class="reveal-card" aria-labelledby="judul-alun">
+            <div class="text-center max-w-2xl mx-auto mb-8"><p class="text-xs uppercase tracking-[0.2em] text-violet font-semibold mb-3">Malam hari</p><h2 id="judul-alun" class="font-serif text-3xl sm:text-4xl font-semibold text-obsidian mb-4">Jalan-Jalan di Batu</h2><p class="text-muted text-base leading-relaxed">Malam harinya, kami jalan-jalan di Batu, jajan gelato dan bakso Malang, serta melihat-lihat pernak-pernik. Kami juga mencoba photostreet bersama. Hasil fotonya menjadi kenangan lucu dan berkesan dari hari ketiga.</p></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/alunbatu.jpeg" alt="Suasana Alun-Alun Batu pada malam hari" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/alunbatu1.jpeg" alt="Jalan-jalan bersama di Alun-Alun Batu" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/alunbatu2.jpeg" alt="Momen kebersamaan di Alun-Alun Batu" loading="lazy">
+                <img class="photo-frame w-full aspect-[4/3] object-cover rounded-2xl border border-mist" src="photo/selasa/alunbatu3.jpeg" alt="Kenangan malam di Alun-Alun Batu" loading="lazy">
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer PAT -->
+    <footer class="site-footer border-t border-white/10 mt-20 py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-8">
+                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white">Living Ever Flowing</h2>
+                <p class="text-sm text-white/60 mt-1">Pelayanan Akhir Tahun 2026 — Kolose 2:6-7</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+                <section class="border-t border-white/15 pt-5" aria-labelledby="footer-panitia">
+                    <h3 id="footer-panitia" class="text-xs uppercase tracking-[0.15em] text-fuchsia-200 font-semibold mb-4">Panitia</h3>
+                    <div class="space-y-2 text-sm text-white/80">
+                        <p><span class="text-white/50">Advisor:</span> Prof. Dr. Albert M. Hutapea</p>
+                        <p><span class="text-white/50">Pendamping:</span> Meidy Lieke Karundeng, M.M.</p>
+                        <p><span class="text-white/50">PJ Acara:</span> Leon F. Simanjuntak</p>
+                        <p><span class="text-white/50">Ketua:</span> Lukas G. Samosir</p>
+                        <p><span class="text-white/50">Sekretaris:</span> Kristalia Vitaloka</p>
+                        <p><span class="text-white/50">Bendahara:</span> Lestari Sri U. Sinaga</p>
+                                                <div class="pt-2 text-white/70"><p class="text-white/50 mb-2">Koordinator:</p><div class="space-y-1"><p>Acara: Sevanya</p><p>Akomodasi &amp; Transportasi: Arzeti Celina Wijaya</p><p>Perlengkapan: Gracella Sigalingging</p><p>Konsumsi: Asaryant Sabatino Talarima</p><p>Kerohanian: Lady Laurize Fellicia Pontoh</p><p>Dana: Florisita Silitonga</p><p>Multimedia: Yecoef Eloi Situmorang</p><p>Disiplin: Evelyn Pretty T. Hutauruk</p></div></div>
+                    </div>
+                </section>
+                <section class="border-t border-white/15 pt-5" aria-labelledby="footer-lagu">
+                    <h3 id="footer-lagu" class="text-xs uppercase tracking-[0.15em] text-fuchsia-200 font-semibold mb-4">Lagu Pelayanan</h3>
+                    <div class="space-y-3 text-sm text-white/75">
+                        <p><span class="text-white/50">Sekolah Sabat:</span> Ride the Morning Winds; His Enduring Mercy and Everlasting Love</p>
+                        <p><span class="text-white/50">Pelayanan Perorangan:</span> Changed</p>
+                        <p><span class="text-white/50">Khotbah:</span> I Will Rejoice; Great Is Thy Faithfulness; Christ in the Storm</p>
+                        <p><span class="text-white/50">PA:</span> Giver of Life; To God Be the Glory; Midnight Cry; The Great Redeemer; The Majesty and Glory of Your Name (kolaborasi Jemaat Dieng); Be Strong in the Lord (penutup)</p>
+                    </div>
+                </section>
+                <section class="border-t border-white/15 pt-5" aria-labelledby="footer-tentang">
+                    <h3 id="footer-tentang" class="text-xs uppercase tracking-[0.15em] text-fuchsia-200 font-semibold mb-4">Tentang Pelayanan</h3>
+                    <div class="space-y-3 text-sm text-white/75">
+                        <p>Berawal dari kerinduan Witnessing Sound Choir untuk berbagi berkat secara langsung melalui pelayanan dan kegiatan sosial di Malang.</p>
+                        <p><span class="text-white/50">Visi:</span> Menjadi saksi Tuhan Yesus Kristus sampai kedatangan-Nya yang kedua.</p>
+                        <p><span class="text-white/50">Misi:</span> Menyaksikan anugerah dan kasih Tuhan melalui lagu pujian.</p>
+                        <p>Pelayanan meliputi pujian, APTA, serta bakti sosial dan pelayanan masyarakat di Jemaat GMAHK Dieng.</p>
+                    </div>
+                </section>
+            </div>
+            <p class="text-center text-xs text-white/45 mt-9">&copy; 2026 Jejak Nada di Malang — Arsip PAT Malang WS</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

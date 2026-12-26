@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jejak Nada di Malang — Galeri Pelayanan & Perjalanan Choir</title>
+
+    <!-- Google Fonts: Playfair Display (Serif) & Plus Jakarta Sans (Sans-serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pearl: '#FCFAFD',
+                        obsidian: '#141218',
+                        muted: '#655E6F',
+                        violet: '#8C0DCE',
+                        blush: '#DB2777',
+                        mist: '#EAE4F0',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS untuk Animasi Scroll Pop-Up & Estetika Tambahan -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans antialiased selection:bg-blush/20 selection:text-obsidian">
+
+    <!-- Top Scroll Progress Bar -->
+    <div class="fixed top-0 left-0 right-0 h-1 bg-mist/80 z-50">
+        <div id="scroll-progress" class="h-full bg-violet w-0 transition-[width] duration-75 ease-out rounded-r-full"></div>
+    </div>
+
+    <!-- Fixed Glassmorphism Navbar (Home, Minggu - Sabtu) -->
+    <nav aria-label="Navigasi Hari" class="fixed top-4 left-1/2 -translate-x-1/2 z-40 max-w-[95vw]">
+        <ul class="glass-nav flex items-center gap-1 sm:gap-1.5 px-2 py-2 rounded-full overflow-x-auto no-scrollbar">
+            <li><a href="Index.html" class="nav-day-link is-active block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Home</a></li>
+            <li><a href="minggu.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Minggu</a></li>
+            <li><a href="senin.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Senin</a></li>
+            <li><a href="selasa.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Selasa</a></li>
+            <li><a href="rabu.html" class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Rabu</a></li>
+            <li><a href="#kamis" data-day-link class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Kamis</a></li>
+            <li><a href="#jumat" data-day-link class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Jumat</a></li>
+            <li><a href="#sabtu" data-day-link class="nav-day-link block whitespace-nowrap px-3.5 sm:px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-all duration-300">Sabtu</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="top" class="hero-bromo min-h-screen flex flex-col items-center justify-center text-center px-6 pt-28 sm:pt-32 pb-16 relative">
+        <div class="max-w-3xl mx-auto">
+            <!-- Logo PAT & WS mengapit Badge GMAHK Dieng, Malang -->
+            <div class="inline-flex items-center justify-center gap-4 sm:gap-6 mb-7">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden bg-white border border-white/80 shadow-md flex items-center justify-center shrink-0">
+                    <img
+                        src="photo/main/logo pat 2026.png"
+                        alt="Logo PAT 2026"
+                        class="w-full h-full object-cover"
+                    >
+                </div>
+                <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs sm:text-sm font-medium tracking-wider uppercase border border-white/25 shadow-[0_8px_24px_-10px_rgba(0,0,0,0.65)]">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span>
+                    GMAHK Dieng, Malang
+                </span>
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full overflow-hidden bg-white border border-white/80 shadow-md flex items-center justify-center shrink-0">
+                    <img
+                        src="photo/main/ws logo.PNG"
+                        alt="Logo Witnessing Sound Choir"
+                        class="w-full h-full object-cover"
+                    >
+                </div>
+            </div>
+
+            <!-- Judul Utama -->
+            <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.12] mb-6 uppercase drop-shadow-md">
+                <span class="text-purple-300">WS</span> Goes To <span class="italic font-semibold text-blue-300">Malang</span>
+            </h1>
+
+            <!-- Subjudul Hangat -->
+            <p class="text-white/90 text-base sm:text-lg leading-relaxed max-w-xl mx-auto font-light drop-shadow-sm">
+                13 Desember 2026 - 20 Desember 2026 Witnessing Sound Choir pergi melayani ke GMAHK Dieng, Malang.
+                Disana kami melakukan banyak pelayanan, mulai dari bernyanyi, pergi melawat ke anggota jemaat yang membutuhkan, melayani kebaktian, dan berbagi makanan untuk para pejuang di jalan.
+            </p>
+        </div>
+
+        <!-- Indikator Scroll ke Bawah -->
+        <a href="#tema-pat" class="mt-16 sm:mt-20 inline-flex flex-col items-center gap-2 text-white/85 hover:text-white transition-colors group">
+            <span class="text-xs uppercase tracking-[0.2em] font-medium">Tema Pelayanan</span>
+            <div class="w-9 h-9 rounded-full border border-white/40 bg-white/15 backdrop-blur-sm flex items-center justify-center shadow-sm group-hover:border-white/70 transition-colors animate-gentle-bounce">
+                <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </div>
+        </a>
+    </header>
+
+    <!-- Section Tema PAT: Living Ever Flowing -->
+    <section id="tema-pat" class="max-w-3xl mx-auto px-6 py-12 sm:py-20">
+        <div class="reveal-card rounded-3xl bg-white/75 backdrop-blur-md border border-mist px-7 py-10 sm:px-12 sm:py-14 text-center shadow-[0_20px_50px_-20px_rgba(20,18,24,0.08)]">
+            <p class="text-xs uppercase tracking-[0.2em] text-blue-600 font-semibold mb-3">
+                Tema PAT 2026 &bull; Kolose 2:6-7
+            </p>
+            <div class="flex items-center justify-center gap-1.5 sm:gap-2 mb-6">
+                <img src="photo/main/logo pat 2026.png" alt="Logo PAT 2026" class="w-16 h-16 sm:w-20 sm:h-20 object-contain shrink-0">
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-blue-700 tracking-tight">
+                    Living <span class="italic font-semibold text-blue-500">Ever Flowing</span>
+                </h2>
+            </div>
+            <blockquote class="font-serif italic text-base sm:text-lg text-obsidian/90 leading-relaxed max-w-2xl mx-auto mb-6">
+                &ldquo;Kamu telah menerima Kristus Yesus, Tuhan kita. Karena itu hendaklah hidupmu tetap di dalam Dia. Hendaklah kamu berakar di dalam Dia dan dibangun di atas Dia, hendaklah kamu bertambah teguh dalam iman yang telah diajarkan kepadamu, dan hendaklah hatimu melimpah dengan syukur.&rdquo;
+            </blockquote>
+            <p class="text-muted text-sm sm:text-base leading-relaxed font-light max-w-xl mx-auto mb-8">
+                Tema ini menjadi pengingat bagi kami untuk tetap berakar kuat di dalam Kristus, bertumbuh dalam iman, dan membiarkan kasih serta rasa syukur terus mengalir melalui pujian dan pelayanan nyata kepada sesama.
+            </p>
+            <a href="#galeri" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-mist text-obsidian text-xs sm:text-sm font-medium shadow-sm hover:border-violet hover:text-violet transition-colors">
+                Recap Kegiatan Kami
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Main Gallery: 9 Foto Sampul Perjalanan Sejajar Vertikal -->
+    <main id="galeri" class="max-w-3xl mx-auto px-6 py-16 sm:py-24">
+        <div class="flex flex-col gap-32 sm:gap-44">
+
+            <!-- Momen 01: Berangkat -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Berangkat"
+                    data-location="Perjalanan Menuju Malang"
+                    data-caption="Awal perjalanan Witnessing Sound Choir menuju GMAHK Dieng, Malang."
+                    data-src="photo/main/berangkat.jpeg"
+                >
+                    <img
+                        src="photo/main/berangkat.jpeg"
+                        alt="Berangkat"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        01
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 01</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">Perjalanan Menuju Malang</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Berangkat
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Awal perjalanan Witnessing Sound Choir menuju GMAHK Dieng, Malang.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 02: Panti Asuhan -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Panti Asuhan"
+                    data-location="Pelayanan Kasih, Malang"
+                    data-caption="Berbagi sukacita, lagu pujian, dan kehangatan bersama adik-adik di panti asuhan."
+                    data-src="photo/main/panti asuhan.jpeg"
+                >
+                    <img
+                        src="photo/main/panti asuhan.jpeg"
+                        alt="Panti Asuhan"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        02
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 02</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">Pelayanan Kasih, Malang</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Panti Asuhan
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Berbagi sukacita, lagu pujian, dan kehangatan bersama adik-adik di panti asuhan.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 03: Melawat -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Melawat"
+                    data-location="Kunjungan Jemaat, Malang"
+                    data-caption="Mengunjungi dan menguatkan anggota jemaat yang membutuhkan dengan doa dan pujian."
+                    data-src="photo/main/melawat.jpeg"
+                >
+                    <img
+                        src="photo/main/melawat.jpeg"
+                        alt="Melawat"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        03
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 03</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">Kunjungan Jemaat, Malang</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Melawat
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Mengunjungi dan menguatkan anggota jemaat yang membutuhkan dengan doa dan pujian.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 04: Alun-Alun Batu -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Alun-Alun Batu"
+                    data-location="Kota Batu, Jawa Timur"
+                    data-caption="Menikmati suasana sejuk dan kebersamaan di sela-sela jadwal pelayanan."
+                    data-src="photo/main/alun2 batu.jpeg"
+                >
+                    <img
+                        src="photo/main/alun2 batu.jpeg"
+                        alt="Alun-Alun Batu"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        04
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 04</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">Kota Batu, Jawa Timur</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Alun-Alun Batu
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Menikmati suasana sejuk dan kebersamaan di sela-sela jadwal pelayanan.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 05: Rabu Malam -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Rabu Malam"
+                    data-location="GMAHK Dieng, Malang"
+                    data-caption="Momen ibadah dan pelayanan pujian di tengah minggu bersama jemaat lokal."
+                    data-src="photo/main/rabu malam.jpeg"
+                >
+                    <img
+                        src="photo/main/rabu malam.jpeg"
+                        alt="Rabu Malam"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        05
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 05</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">GMAHK Dieng, Malang</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Rabu Malam
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Momen ibadah dan pelayanan pujian di tengah minggu bersama jemaat lokal.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 06: Puncak Bromo -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Puncak Bromo"
+                    data-location="Gunung Bromo, Jawa Timur"
+                    data-caption="Menikmati panorama dan udara dingin di puncak Bromo bersama tim."
+                    data-src="photo/main/puncak bromo.jpeg"
+                >
+                    <img
+                        src="photo/main/puncak bromo.jpeg"
+                        alt="Puncak Bromo"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        06
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 06</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">Gunung Bromo, Jawa Timur</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Puncak Bromo
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Menikmati panorama dan udara dingin di puncak Bromo bersama tim.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 07: Lembah Bromo -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Lembah Bromo"
+                    data-location="Gunung Bromo, Jawa Timur"
+                    data-caption="Momen seru dan kebersamaan di tengah hamparan lembah Bromo."
+                    data-src="photo/main/lembah bromo.jpeg"
+                >
+                    <img
+                        src="photo/main/lembah bromo.jpeg"
+                        alt="Lembah Bromo"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        07
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 07</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">Gunung Bromo, Jawa Timur</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Lembah Bromo
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Momen seru dan kebersamaan di tengah hamparan lembah Bromo.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 08: Hari Sabbath -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Hari Sabbath"
+                    data-location="GMAHK Dieng, Malang"
+                    data-caption="Beribadah dan memuji Tuhan bersama pada hari Sabbath yang penuh berkat."
+                    data-src="photo/main/hari sabbath.jpeg"
+                >
+                    <img
+                        src="photo/main/hari sabbath.jpeg"
+                        alt="Hari Sabbath"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        08
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 08</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">GMAHK Dieng, Malang</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Hari Sabbath
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        Beribadah dan memuji Tuhan bersama pada hari Sabbath yang penuh berkat.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Momen 09: Collab -->
+            <article class="reveal-card group">
+                <div
+                    class="photo-frame relative aspect-[16/10] w-full rounded-2xl overflow-hidden bg-mist/60 border border-mist cursor-pointer"
+                    data-lightbox-trigger
+                    data-title="Collab"
+                    data-location="GMAHK Dieng, Malang"
+                    data-caption="Harmoni kolaborasi yang mempererat persaudaraan dan pelayanan bersama."
+                    data-src="photo/main/collab.jpeg"
+                >
+                    <img
+                        src="photo/main/collab.jpeg"
+                        alt="Collab"
+                        loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                    >
+                    <div class="absolute top-4 left-4 px-3 py-1 rounded-full bg-white/90 backdrop-blur-md text-obsidian text-xs font-semibold tracking-widest shadow-sm border border-mist/80">
+                        09
+                    </div>
+                    <div class="absolute bottom-4 right-4 px-3 py-1.5 rounded-full bg-obsidian/75 backdrop-blur-md text-white text-xs font-medium opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center gap-1.5">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16zM11 8v6M8 11h6"></path>
+                        </svg>
+                        Lihat Penuh
+                    </div>
+                </div>
+
+                <div class="reveal-caption mt-6 sm:mt-8 px-1 sm:px-2">
+                    <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.15em] text-violet font-medium mb-2">
+                        <span>Momen 09</span>
+                        <span class="text-blush/70">•</span>
+                        <span class="text-muted">GMAHK Dieng, Malang</span>
+                    </div>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-obsidian mb-2.5">
+                        Collab with DAYC
+                    </h2>
+                    <p class="text-muted text-base leading-relaxed font-light">
+                        WS x DAYC bernyanyi bersama dalam acara penutup Pemuda Advent (PA).
+                    </p>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <!-- Footer PAT -->
+    <footer class="site-footer border-t border-white/10 mt-20 py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-8">
+                <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white">Living Ever Flowing</h2>
+                <p class="text-sm text-white/60 mt-1">Pelayanan Akhir Tahun 2026 · Kolose 2:6-7</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+                <section class="border-t border-white/15 pt-5" aria-labelledby="footer-panitia">
+                    <h3 id="footer-panitia" class="text-xs uppercase tracking-[0.15em] text-fuchsia-200 font-semibold mb-4">Panitia</h3>
+                    <div class="space-y-2 text-sm text-white/80">
+                        <p><span class="text-white/50">Advisor:</span> Prof. Dr. Albert M. Hutapea</p>
+                        <p><span class="text-white/50">Pendamping:</span> Meidy Lieke Karundeng, M.M.</p>
+                        <p><span class="text-white/50">PJ Acara:</span> Leon F. Simanjuntak</p>
+                        <p><span class="text-white/50">Ketua:</span> Lukas G. Samosir</p>
+                        <p><span class="text-white/50">Sekretaris:</span> Kristalia Vitaloka</p>
+                        <p><span class="text-white/50">Bendahara:</span> Lestari Sri U. Sinaga</p>
+                                                <div class="pt-2 text-white/70"><p class="text-white/50 mb-2">Koordinator:</p><div class="space-y-1"><p>Acara: Sevanya</p><p>Akomodasi &amp; Transportasi: Arzeti Celina Wijaya</p><p>Perlengkapan: Gracella Sigalingging</p><p>Konsumsi: Asaryant Sabatino Talarima</p><p>Kerohanian: Lady Laurize Fellicia Pontoh</p><p>Dana: Florisita Silitonga</p><p>Multimedia: Yecoef Eloi Situmorang</p><p>Disiplin: Evelyn Pretty T. Hutauruk</p></div></div>
+                    </div>
+                </section>
+                <section class="border-t border-white/15 pt-5" aria-labelledby="footer-lagu">
+                    <h3 id="footer-lagu" class="text-xs uppercase tracking-[0.15em] text-fuchsia-200 font-semibold mb-4">Lagu Pelayanan</h3>
+                    <div class="space-y-3 text-sm text-white/75">
+                        <p><span class="text-white/50">Sekolah Sabat:</span> Ride the Morning Winds; His Enduring Mercy and Everlasting Love</p>
+                        <p><span class="text-white/50">Pelayanan Perorangan:</span> Changed</p>
+                        <p><span class="text-white/50">Khotbah:</span> I Will Rejoice; Great Is Thy Faithfulness; Christ in the Storm</p>
+                        <p><span class="text-white/50">PA:</span> Giver of Life; To God Be the Glory; Midnight Cry; The Great Redeemer; The Majesty and Glory of Your Name (kolaborasi Jemaat Dieng); Be Strong in the Lord (penutup)</p>
+                    </div>
+                </section>
+                <section class="border-t border-white/15 pt-5" aria-labelledby="footer-tentang">
+                    <h3 id="footer-tentang" class="text-xs uppercase tracking-[0.15em] text-fuchsia-200 font-semibold mb-4">Tentang Pelayanan</h3>
+                    <div class="space-y-3 text-sm text-white/75">
+                        <p>Berawal dari kerinduan Witnessing Sound Choir untuk berbagi berkat secara langsung melalui pelayanan dan kegiatan sosial di Malang.</p>
+                        <p><span class="text-white/50">Visi:</span> Menjadi saksi Tuhan Yesus Kristus sampai kedatangan-Nya yang kedua.</p>
+                        <p><span class="text-white/50">Misi:</span> Menyaksikan anugerah dan kasih Tuhan melalui lagu pujian.</p>
+                        <p>Pelayanan meliputi pujian, APTA, serta bakti sosial dan pelayanan masyarakat di Jemaat GMAHK Dieng.</p>
+                    </div>
+                </section>
+            </div>
+            <p class="text-center text-xs text-white/45 mt-9">&copy; 2026 Jejak Nada di Malang — Arsip PAT Malang WS</p>
+        </div>
+    </footer>
+
+    <!-- Modal Lightbox Preview -->
+    <div id="lightbox" class="lightbox-backdrop fixed inset-0 z-50 bg-obsidian/85 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8" aria-hidden="true" role="dialog">
+        <button
+            id="lightbox-close"
+            type="button"
+            aria-label="Tutup pratinjau"
+            class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors"
+        >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+        </button>
+
+        <div class="lightbox-content max-w-4xl w-full bg-pearl rounded-2xl overflow-hidden shadow-2xl border border-mist/60">
+            <div class="aspect-[16/10] w-full bg-obsidian/10 overflow-hidden">
+                <img id="lightbox-img" src="" alt="" class="w-full h-full object-cover">
+            </div>
+            <div class="p-6 sm:p-7">
+                <p id="lightbox-location" class="text-xs uppercase tracking-[0.15em] text-blush font-medium mb-1"></p>
+                <h3 id="lightbox-title" class="font-serif text-xl sm:text-2xl font-semibold text-obsidian mb-1.5"></h3>
+                <p id="lightbox-caption" class="text-muted text-sm sm:text-base font-light"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript: Scroll Progress, IntersectionObserver Pop-Up, & Lightbox -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
